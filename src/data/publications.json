@@ -1,7 +1,7 @@
 {
   "stats": {
     "totalPublications": 74,
-    "totalCitations": 584,
+    "totalCitations": 592,
     "hIndex": 15,
     "avgCitations": 8
   },
@@ -97,7 +97,7 @@
       "journal": "ACS nano 20 (32), 22865-22874",
       "year": 2026,
       "type": "article",
-      "citations": 0,
+      "citations": 2,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HC8AFQcAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HC8AFQcAAAAJ:O3NaXMp0MMsC"
     },
     {
@@ -274,7 +274,7 @@
       "journal": "Advanced Optical Materials 13 (8), 2402751",
       "year": 2025,
       "type": "article",
-      "citations": 27,
+      "citations": 28,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HC8AFQcAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HC8AFQcAAAAJ:j3f4tGmQtD8C"
     },
     {
@@ -348,7 +348,7 @@
       "journal": "arXiv preprint arXiv:2409.12313",
       "year": 2024,
       "type": "article",
-      "citations": 6,
+      "citations": 7,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HC8AFQcAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HC8AFQcAAAAJ:TQgYirikUcIC"
     },
     {
@@ -528,7 +528,7 @@
       "journal": "Photonics Research 12 (5), 1055-1066",
       "year": 2024,
       "type": "article",
-      "citations": 44,
+      "citations": 47,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HC8AFQcAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HC8AFQcAAAAJ:7PzlFSSx8tAC"
     },
     {
@@ -640,7 +640,7 @@
       "journal": "Optical Materials Express 13 (10), 2711-2725",
       "year": 2023,
       "type": "article",
-      "citations": 31,
+      "citations": 32,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HC8AFQcAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HC8AFQcAAAAJ:aqlVkmm33-oC"
     },
     {
