@@ -1,7 +1,7 @@
 {
   "stats": {
     "totalPublications": 74,
-    "totalCitations": 592,
+    "totalCitations": 594,
     "hIndex": 15,
     "avgCitations": 8
   },
@@ -24,7 +24,7 @@
       "journal": "Nature Nanotechnology, 1-10",
       "year": 2026,
       "type": "article",
-      "citations": 0,
+      "citations": 1,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HC8AFQcAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HC8AFQcAAAAJ:RYcK_YlVTxYC"
     },
     {
@@ -150,7 +150,7 @@
       "journal": "Light: Science & Applications 15 (1), 42",
       "year": 2026,
       "type": "article",
-      "citations": 7,
+      "citations": 8,
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=HC8AFQcAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=HC8AFQcAAAAJ:GnPB-g6toBAC"
     },
     {
